@@ -17,12 +17,13 @@ A Python tool for executing `.http` files (REST Client format) and testing APIs 
 
 1. Install dependencies:
 ```bash
+cd src
 pip install -r requirements.txt
 ```
 
 2. Make the script executable (optional):
 ```bash
-chmod +x http_runner.py
+chmod +x src/http_runner.py
 ```
 
 ## Usage
@@ -30,7 +31,7 @@ chmod +x http_runner.py
 ### Basic Usage
 
 ```bash
-python http_runner.py api-tests.http
+python src/http_runner.py api-tests.http
 ```
 
 ### With Variables
@@ -43,30 +44,30 @@ api_key=your-api-key-here
 
 Then use it:
 ```bash
-python http_runner.py api-tests.http --variables vars.env
+python src/http_runner.py api-tests.http --variables vars.env
 ```
 
 ### Verbose Mode
 
 Show detailed response bodies:
 ```bash
-python http_runner.py api-tests.http --verbose
+python src/http_runner.py api-tests.http --verbose
 ```
 
 ### Other Options
 
 ```bash
 # Custom timeout
-python http_runner.py api-tests.http --timeout 60
+python src/http_runner.py api-tests.http --timeout 60
 
 # Disable SSL verification (not recommended for production)
-python http_runner.py api-tests.http --no-verify-ssl
+python src/http_runner.py api-tests.http --no-verify-ssl
 
 # Disable colored output
-python http_runner.py api-tests.http --no-color
+python src/http_runner.py api-tests.http --no-color
 
 # Exit with error code on failure (useful for CI/CD)
-python http_runner.py api-tests.http --exit-on-failure
+python src/http_runner.py api-tests.http --exit-on-failure
 ```
 
 ## .http File Format
@@ -151,13 +152,15 @@ Statistics
 ## Project Structure
 
 ```
-src/
-├── http_parser.py      # Parser for .http files
-├── request_executor.py # HTTP request executor
-├── output_formatter.py # Smart output formatting
-├── http_runner.py      # Main CLI entry point
-├── requirements.txt    # Python dependencies
-└── README.md          # This file
+http-runner/
+├── README.md          # This file
+└── src/
+    ├── http_parser.py      # Parser for .http files
+    ├── request_executor.py # HTTP request executor
+    ├── output_formatter.py # Smart output formatting
+    ├── http_runner.py      # Main CLI entry point
+    ├── requirements.txt    # Python dependencies
+    └── example.http        # Example .http file
 ```
 
 ## License
