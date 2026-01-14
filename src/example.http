@@ -1,0 +1,32 @@
+### Example: Get all users
+GET https://jsonplaceholder.typicode.com/users
+Accept: application/json
+
+### Example: Get single user
+GET https://jsonplaceholder.typicode.com/users/1
+Accept: application/json
+
+### Example: Create a post
+POST https://jsonplaceholder.typicode.com/posts
+Content-Type: application/json
+
+{
+  "title": "Test Post",
+  "body": "This is a test post created by HTTP Runner",
+  "userId": 1
+}
+
+### Example: Update a post
+PUT https://jsonplaceholder.typicode.com/posts/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Updated Post",
+  "body": "This post has been updated",
+  "userId": 1
+}
+
+### Example: Delete a post
+DELETE https://jsonplaceholder.typicode.com/posts/1
+
