@@ -14,6 +14,8 @@ namespace HttpRunner
 
         public HttpRequest()
         {
+            Method = string.Empty;
+            Url = string.Empty;
             Headers = new Dictionary<string, string>();
             Variables = new Dictionary<string, string>();
         }

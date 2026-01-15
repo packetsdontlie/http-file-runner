@@ -1,11 +1,12 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
     <IsTestProject>true</IsTestProject>
+    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,6 +24,15 @@
 
   <ItemGroup>
     <ProjectReference Include="HttpRunner.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="HttpParser.cs" />
+    <Compile Remove="HttpRequest.cs" />
+    <Compile Remove="RequestExecutor.cs" />
+    <Compile Remove="RequestResult.cs" />
+    <Compile Remove="OutputFormatter.cs" />
+    <Compile Remove="Program.cs" />
   </ItemGroup>
 
 </Project>

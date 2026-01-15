@@ -6,7 +6,7 @@ Provides colored, formatted output with statistics and details.
 import json
 from typing import List, Optional
 from datetime import datetime
-from request_executor import RequestResult
+from .request_executor import RequestResult
 
 
 class OutputFormatter:

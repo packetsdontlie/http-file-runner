@@ -7,7 +7,7 @@ import requests
 import time
 from typing import Dict, Optional, Any
 from dataclasses import dataclass, field
-from http_parser import HttpRequest
+from .http_parser import HttpRequest
 
 
 @dataclass

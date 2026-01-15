@@ -10,9 +10,9 @@ import os
 from pathlib import Path
 from typing import Dict, Optional
 
-from http_parser import HttpParser, HttpRequest
-from request_executor import RequestExecutor
-from output_formatter import OutputFormatter
+from .http_parser import HttpParser, HttpRequest
+from .request_executor import RequestExecutor
+from .output_formatter import OutputFormatter
 
 
 def load_variables(var_file: Optional[str]) -> Dict[str, str]:

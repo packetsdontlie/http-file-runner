@@ -16,12 +16,12 @@ A C# port of the HTTP Runner tool for executing `.http` files (REST Client forma
 
 ## Requirements
 
-- .NET 8.0 SDK or later
+- .NET 10.0 SDK or later
 - Windows, macOS, or Linux
 
 ## Installation
 
-1. Install .NET 8.0 SDK from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
+1. Install .NET 10.0 SDK from [https://dotnet.microsoft.com/download](https://dotnet.microsoft.com/download)
 
 2. Restore dependencies:
 ```bash
@@ -45,7 +45,7 @@ dotnet run -- example.http
 Or build and run:
 ```bash
 dotnet build -c Release
-./bin/Release/net8.0/HttpRunner example.http
+./bin/Release/net10.0/HttpRunner example.http
 ```
 
 ### With Variables
@@ -192,7 +192,7 @@ dotnet test
 dotnet build -c Release
 ```
 
-The executable will be in `bin/Release/net8.0/HttpRunner` (or `HttpRunner.exe` on Windows).
+The executable will be in `bin/Release/net10.0/HttpRunner` (or `HttpRunner.exe` on Windows).
 
 ## Differences from Python Version
 
